@@ -32,6 +32,8 @@
     "!src/**/*.test.page.js"
   ],
   "moduleNameMapper": {
-    "\\.svg$": "<rootDir>/test/mocks/svg.js"
+    "\\.svg$": "<rootDir>/test/mocks/svg.js",
+    "^passbolt-styleguide/(.*)$": "<rootDir>/$1",
+    "^haspr-styleguide/(.*)$": "<rootDir>/$1"
   }
 }
